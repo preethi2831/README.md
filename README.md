@@ -197,5 +197,7 @@ export default Notifications;
 
 <img width="404" height="609" alt="image" src="https://github.com/user-attachments/assets/15f15f4a-4b70-429a-93e1-c1244482ccee" />
 
+
+
 ## Result:
 The web page is succesfully created.
